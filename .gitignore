@@ -20,7 +20,6 @@ syntax: glob
 *.build
 build
 build.sh
-bump_version.sh
 config
 Dockerfile
 extra_data
@@ -32,7 +31,6 @@ Miniconda3-latest-Linux-x86_64.sh
 node.pid
 public.key
 private.key
-sedscr
 server_key.pem
 server_cert.pem
 _trial_temp
