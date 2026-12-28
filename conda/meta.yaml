@@ -1,6 +1,6 @@
 package:
   name: pangalactic.vger
-  version: "4.4"
+  version: "4.5.dev0"
 
 source:
         path: /home/waterbug/clones/pangalactic.vger
@@ -15,7 +15,7 @@ requirements:
     - base58
     - ecdsa
     - openldap
-    - pangalactic.core >=4.4
+    - pangalactic.core >=4.5.dev0
     - postgresql
     # NOTE: psycopg == psycopg 3 (better than psycopg2!)
     - psycopg
