@@ -29,7 +29,7 @@ classifiers = [
 # declared here either -- the repository service's runtime dependencies come
 # from the "run:" section of its conda recipe. If they are ever wanted here,
 # they are at minimum: pangalactic.core, autobahn, twisted, crossbar,
-# psycopg2, pynacl, ruamel_yaml.
+# psycopg2, pynacl, ruamel.yaml.
 dependencies = []
 
 [project.optional-dependencies]

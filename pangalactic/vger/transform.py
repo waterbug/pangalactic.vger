@@ -4,8 +4,11 @@
 Script to transform serialized data to a specified schema.
 """
 import argparse
-import ruamel_yaml as yaml
+# ruamel.yaml
+from ruamel.yaml import YAML
+yaml = YAML(typ='safe')
 
+from pangalactic.core import yaml_dumps
 from pangalactic.core.mapping import to_2_0_0
 
 
@@ -20,9 +23,9 @@ if __name__ == '__main__':
     f = open(args.file_path)
     data = f.read()
     f.close()
-    sos = yaml.safe_load(data)
+    sos = yaml.load(data)
     sos_out = to_2_0_0(sos)
-    data_out = yaml.safe_dump(sos_out, default_flow_style=False)
+    data_out = yaml_dumps(sos_out, allow_unicode=False)
     f = open('x-2.0.0-data.yaml', 'w')
     f.write(data_out)
     f.close()

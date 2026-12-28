@@ -47,7 +47,9 @@ from datetime import timedelta
 from functools import partial
 from uuid import uuid4
 
-import ruamel_yaml as yaml
+# ruamel.yaml
+from ruamel.yaml import YAML
+yaml = YAML(typ='safe')
 
 from pydispatch import dispatcher
 
@@ -277,7 +279,7 @@ class RepositoryService(ApplicationSession):
                     fpath = os.path.join(extra_data_path, fname)
                     with open(fpath) as f:
                         data = f.read()
-                        sobjs = yaml.safe_load(data)
+                        sobjs = yaml.load(data)
                         try:
                             objs = deserialize(orb, sobjs)
                             orb.log.info('    successfully deserialized.')
